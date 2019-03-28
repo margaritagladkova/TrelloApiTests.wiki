@@ -1,4 +1,4 @@
-Trello API Tests are created using MSTests and SpecFlow BDD framework. 
+Trello API Tests are created using MSTests and SpecFlow BDD framework with Gherkin Syntax. 
 Easiest way to run the tests is executing them via Test Explorer Window of the solution in Microsoft Visual Studio.
 
 Solution Consists of 2 projects: 
