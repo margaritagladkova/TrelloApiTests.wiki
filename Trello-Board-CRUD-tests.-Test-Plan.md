@@ -1,7 +1,8 @@
 ## For each case Verify:
 * Response status code, Response Message, Response Body
 * Verify fields of the entity obtained/created
-* Verify related entities affected (cards, lists, permissions etc)
+* Verify related nested entities affected (cards, lists, permissions etc)
+* Verify related entities which have Board as nested entity affected (organizations etc)
 
 # **CREATE**
 
